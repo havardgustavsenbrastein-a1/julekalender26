@@ -5445,23 +5445,105 @@ satt på pause frem til nyttår. 🎅
 
 23:{
 
-type:"Finale",
+type:"Den store juletrekningen",
 
-title:"Den store førjulstrekningen",
+title:"🏆 Sos.koms store julefinale!",
 
 icon:"🏆",
 
-teaser:"Alle loddene teller",
+teaser:"Hvem stikker av med hovedpremien?",
 
 content:`
 
+<div class="christmas-finale">
+
+<div style="font-size:60px;margin-bottom:15px;">
+🎄🎁🏆
+</div>
+
 <p>
-
-Vi trekker en vinner
-blant alle som har deltatt
-gjennom desember.
-
+Etter 22 dager med konkurranser,
+julequotes, rampestreker og quiz
+er tiden endelig inne!
 </p>
+
+<p class="quote">
+<strong>
+Sos.kom har gjennomført
+en høyst vitenskapelig trekning.
+</strong>
+
+<br><br>
+
+Nå skal årets heldige vinner avsløres!
+</p>
+
+
+<div style="
+max-width:760px;
+margin:28px auto;
+padding:35px 25px;
+background:linear-gradient(145deg,#071f5b,#123c75);
+border:5px solid #edc56c;
+border-radius:24px;
+color:white;
+text-align:center;
+box-shadow:0 20px 45px rgba(0,0,0,.3);
+">
+
+<div style="font-size:48px;margin-bottom:12px;">
+🎁
+</div>
+
+<div style="
+color:#ffe7a6;
+font-size:13px;
+font-weight:900;
+letter-spacing:3px;
+margin-bottom:18px;
+">
+SOS.KOMS STORE JULETREKNING
+</div>
+
+
+<button
+type="button"
+id="revealWinnerButton"
+onclick="revealChristmasWinner()"
+style="
+padding:18px 28px;
+background:#3aaa35;
+color:white;
+border:3px solid #edc56c;
+border-radius:14px;
+font-size:19px;
+font-weight:900;
+cursor:pointer;
+">
+🎁 AVSLØR VINNEREN!
+</button>
+
+
+<div
+id="christmasWinnerResult"
+style="display:none;margin-top:20px;"
+aria-live="polite">
+</div>
+
+</div>
+
+
+<p>
+Tusen takk til alle som har deltatt
+og bidratt til å gjøre desember
+litt morsommere! ❤️
+</p>
+
+<div class="prize-label">
+🎄 God jul fra Sos.kom!
+</div>
+
+</div>
 
 `
 
